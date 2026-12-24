@@ -1,0 +1,18 @@
+IROS:
+  color: 'var(--ren-badge)'
+ISSRE:
+  color: 'var(--ren-badge)'
+FSE:
+  color: 'var(--ren-badge)'
+DTRAP:
+  color: 'var(--ren-badge)'
+ESORICS:
+  color: 'var(--ren-badge)'
+ICST:
+  color: 'var(--ren-badge)'
+TETCI:
+  color: 'var(--ren-badge)'
+PLDI:
+  color: 'var(--ren-badge)'
+WiSec:
+  color: 'var(--ren-badge)'
