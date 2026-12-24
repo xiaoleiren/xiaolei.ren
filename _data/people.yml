@@ -1,0 +1,37 @@
+lab_name: Program Analysis and Trustworthy Systems Laboratory
+lab_name_zh: 程序分析与可信系统实验室
+center: Software Security and Reliability Research Center
+center_zh: 软件安全与可靠性研究中心
+institution: Macau University of Science and Technology
+groups:
+- title: PhD students
+  members:
+  - name: Ketang Chen
+    role: PhD student
+    prior:
+    - Master’s degree — Guangdong University of Technology
+    photo: ketang
+  - name: Junxi Chen
+    role: PhD student
+    prior:
+    - Bachelor’s degree — Sun Yat-sen University
+    - Master’s degree — Macau University of Science and Technology
+    photo: junxi
+  - name: Binsheng Feng
+    role: PhD student
+    prior:
+    - Bachelor’s degree — Northeastern University
+    - Master’s degree — Southeast University
+    photo: binsheng
+- title: Master’s students
+  members:
+  - name: Wenjie Cao
+    role: Master’s student
+    prior: []
+    photo: wenjie
+- title: Undergraduate students
+  members:
+  - name: Liangchen Chen
+    role: Undergraduate student
+    prior: []
+    photo: liangchen

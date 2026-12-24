@@ -1,51 +1,52 @@
-# [Hugo Academic CV Theme](https://github.com/HugoBlox/theme-academic-cv)
+# Xiaolei Ren | Academic Website
 
-[![Screenshot](.github/preview.webp)](https://hugoblox.com/templates/)
+Academic website for Xiaolei Ren, Macau University of Science and Technology.
+Built on the official MIT-licensed **al-folio v1.x** starter (upstream main snapshot, commit 9763441, downloaded 2026-12-25).
+Original site: https://github.com/xiaoleiren/xiaolei.ren
+Hosting: GitHub + Netlify; production domain: https://xiaolei.ren
 
-The Hugo **Academic CV Template** empowers you to easily create your job-winning online resumé, showcase your academic publications, and create online courses or knowledge bases to grow your audience.
+## Content workflow
 
-[![Get Started](https://img.shields.io/badge/-Get%20started-ff4655?style=for-the-badge)](https://hugoblox.com/templates/)
-[![Discord](https://img.shields.io/discord/722225264733716590?style=for-the-badge)](https://discord.com/channels/722225264733716590/742892432458252370/742895548159492138)  
-[![Twitter Follow](https://img.shields.io/twitter/follow/GetResearchDev?label=Follow%20on%20Twitter)](https://twitter.com/GetResearchDev)
+- Home: `_pages/about.md`
+- Research & service: `_pages/research.md`, `_pages/service.md`
+- Publications: `_bibliography/papers.bib` (BibTeX, select homepage entries with `selected={true}`)
+- Team: `_data/people.yml` + `_pages/people.md` (grouped by degree; actual member names and education).
+- Teaching: `_teachings/*.md`; each is a separate course with its own permalink. Add official `schedule` rows and materials when ready.
+- Short academic background: `_pages/about.md` (no separate CV page).
+- Theme refinements: `assets/css/ren.css`; `_plugins/ren_style.rb` includes the stylesheet after upstream styles without overriding the gem.
+- Original user-provided team photo artwork resides at `assets/img/lab/roster-original.png`. The portraits and lab mark are displayed using CSS sprite positioning; no AI retouching or fabricated imagery.
 
-️**Trusted by 250,000+ researchers, educators, and students.** Highly customizable via the integrated **no-code, Hugo Blox Builder**, making every site truly personalized ⭐⭐⭐⭐⭐
+## Local build
 
-Easily write technical content with plain text Markdown, LaTeX math, diagrams, RMarkdown, or Jupyter, and import publications from BibTeX.
+Install Ruby 3.3.5, Node 22, Python 3 and Bundler 4.0.6; from the repository root:
 
-[Check out the latest demo](https://academic-demo.netlify.app/) of what you'll get in less than 10 minutes, or [get inspired by our academics and research groups](https://hugoblox.com/creators/).
+```sh
+gem install bundler -v 4.0.6
+bundle install
+bash scripts/build.sh
+bundle exec jekyll serve
+```
 
-The integrated [**Hugo Blox Builder**](https://hugoblox.com) and CMS makes it easy to create a beautiful website for free. Edit your site in the CMS (or your favorite editor), generate it with [Hugo](https://github.com/gohugoio/hugo), and deploy with GitHub or Netlify. Customize anything on your site with widgets, light/dark themes, and language packs.
+See [DEPLOYMENT.md](DEPLOYMENT.md) before changing the production branch.
 
-- 👉 [**Get Started**](https://hugoblox.com/templates/)
-- 📚 [View the **documentation**](https://docs.hugoblox.com/)
-- 💬 [Chat with the **Hugo Blox Builder community**](https://discord.gg/z8wNYzb) or [**Hugo community**](https://discourse.gohugo.io)
-- 🐦 Twitter: [@GetResearchDev](https://twitter.com/GetResearchDev) [@GeorgeCushen](https://twitter.com/GeorgeCushen) [#MadeWithHugoBlox](https://twitter.com/search?q=%23MadeWithHugoBlox&src=typed_query)
-- ⬇️ **Automatically import your publications from BibTeX** with the [Hugo Academic CLI](https://github.com/GetRD/academic-file-converter)
-- 💡 [Suggest an improvement](https://github.com/HugoBlox/hugo-blox-builder/issues)
-- ⬆️ **Updating?** View the [Update Guide](https://docs.hugoblox.com/reference/update/) and [Release Notes](https://github.com/HugoBlox/hugo-blox-builder/releases)
+## License
 
-## We ask you, humbly, to support this open source movement
+The upstream al-folio MIT license is retained in LICENSE.
+The original Hugo project license is retained in LICENSE-HUGO.md.
+The professor's own portrait, laboratory artwork, and academic content remain subject to their respective rights; do not reuse team photos without permission.
 
-Today we ask you to defend the open source independence of the Hugo Blox Builder and themes 🐧
+For a Chinese deployment guide, see [docs/DEPLOYMENT_ZH.md](docs/DEPLOYMENT_ZH.md). The independent offline preview is a demonstration of the site’s content and proposed layout; actual al-folio build output may differ.
 
-We're an open source movement that depends on your support to stay online and thriving, but 99.9% of our creators don't give; they simply look the other way.
+## Optional offline design preview
 
-### [❤️ Click here to become a Sponsor, unlocking awesome perks such as _exclusive academic templates and blocks_](https://hugoblox.com/sponsor/)
+The separately supplied single HTML file can be opened in a standard browser without installation. To regenerate it after content updates, install Pandoc and Python packages PyYAML and lxml, then run:
 
-<!--
-<p align="center"><a href="https://hugoblox.com/templates/" target="_blank" rel="noopener"><img src="https://hugoblox.com/uploads/readmes/academic_logo_200px.png" alt="Hugo Academic Theme for Hugo Blox Builder"></a></p>
--->
+```sh
+python3 scripts/make_offline_preview.py . /tmp/xiaolei_ren_preview.html
+```
 
-## Demo image credits
+This optional tool is not part of the Jekyll/Netlify build. It renders a proposed layout using the same data and custom styles; it is not a replacement for Jekyll or the required live Deploy Preview.
 
-- [Unsplash](https://unsplash.com)
+## Color theme
 
-## Latest news
-
-<!--START_SECTION:news-->
-* [6 Compelling Reasons I Switched from WordPress to Hugo](https:&#x2F;&#x2F;hugoblox.com&#x2F;vs&#x2F;wordpress&#x2F;)
-* [The 7 best landing page builders in 2024](https:&#x2F;&#x2F;hugoblox.com&#x2F;blog&#x2F;7-best-landing-page-builders&#x2F;)
-* [Start a Blog and Make Money in 2024: Here&#39;s What You Need to Know](https:&#x2F;&#x2F;hugoblox.com&#x2F;blog&#x2F;start-a-blog-and-make-money&#x2F;)
-* [Hugo vs Quarto: Which One is Better for 2024?](https:&#x2F;&#x2F;hugoblox.com&#x2F;vs&#x2F;quarto&#x2F;)
-* [Easily make an academic CV website to get more cites and grow your audience 🚀](https:&#x2F;&#x2F;hugoblox.com&#x2F;blog&#x2F;easily-make-academic-website&#x2F;)
-<!--END_SECTION:news-->
+The final visual identity uses blue #145BBB unchanged from V3 and bright yellow #FFDD00 inspired by the lab room. It is not an official university color specification. Yellow is used for accents, not small text on white. The comparison palette controls have been removed from the V4 preview.

@@ -1,0 +1,120 @@
+/* Site-owned visual refinement, loaded after the upstream al-folio core theme. */
+/* Final personal palette: blue retained from V3, vivid yellow inspired by the lab room. */
+:root, html[data-theme="light"] {
+  --global-theme-color: #145bbb;
+  --global-hover-color: #123f83;
+  --global-text-color: #303844;
+  --global-bg-color: #ffffff;
+  --global-divider-color: #e0e7f1;
+  --ren-heading: #16325c;
+  --ren-muted: #536476;
+  --ren-border: #dfe7f0;
+  --ren-panel: #f4f7fc;
+  --ren-link: #145bbb;
+  --ren-accent: #ffdd00;
+  --ren-badge: #145bbb;
+  --ren-award-bg: #fffde3;
+  --ren-award-text: #16325c;
+}
+html[data-theme="dark"] {
+  --global-theme-color: #9dc4ff;
+  --global-hover-color: #c6ddff;
+  --global-bg-color: #17212e;
+  --global-text-color: #dbe6f4;
+  --global-divider-color: #3a485b;
+  --ren-heading: #edf4ff;
+  --ren-muted: #adbed3;
+  --ren-border: #394659;
+  --ren-panel: #212f41;
+  --ren-link: #9dc4ff;
+  --ren-accent: #ffdd00;
+  --ren-badge: #145bbb;
+  --ren-award-bg: #303021;
+  --ren-award-text: #ffdd00;
+}
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+h1,h2,h3,h4 { color:var(--ren-heading); letter-spacing:-.025em; font-weight:600; }
+h1 { font-weight:650; }
+a { text-underline-offset: .16em; }
+a:focus-visible { outline:2px solid var(--ren-link); outline-offset:4px; border-radius:3px; }
+.ren-focus { border-top:1px solid var(--ren-border); padding:1.15rem 0 .2rem; margin-top:1.5rem; }
+.ren-subnav { display:flex; gap:.45rem 1.2rem; flex-wrap:wrap; font-size:.94rem; clear:both; padding:.8rem 0 1rem; }
+.ren-subnav a { color:var(--ren-link); font-weight:500; }
+.ren-opportunity { margin:1.5rem 0; border-left:3px solid var(--ren-accent); background:var(--ren-panel); padding:1rem 1.2rem; border-radius:0 5px 5px 0; clear:both; }
+.ren-opportunity p:last-child { margin-bottom:0; }
+.ren-labheader { display:flex; align-items:center; gap:1.35rem; padding:1.2rem 0 1.45rem; border-bottom:1px solid var(--ren-border); margin-bottom:1.8rem; }
+.ren-labheader h2 { font-size:clamp(1.22rem,2vw,1.72rem); line-height:1.3; margin:0 0 .2rem; }
+.ren-labheader p { margin:.2rem 0; color:var(--ren-muted); font-size:.95rem; line-height:1.6; }
+.ren-chinese { font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif; }
+.ren-labmark { flex:0 0 78px; aspect-ratio:1; background: url("../img/lab/roster-original.png") 15.46% 97.7% / 648.9% auto no-repeat; border-radius:6px; }
+.ren-section-head { margin-top:2.1rem; border-bottom:1px solid var(--ren-border); padding-bottom:.55rem; margin-bottom:1.05rem; font-size:1.25rem; }
+.ren-pi { display:flex; align-items:center; gap:1.25rem; margin:.6rem 0 1.65rem; }
+.ren-pi img { width:110px; height:145px; aspect-ratio:110/145; object-fit:cover; border-radius:5px; border:1px solid var(--ren-border); }
+.ren-pi h3, .ren-person h3, .ren-course h3 { font-size:1.04rem; line-height:1.35; margin:0 0 .35rem; font-weight:620; }
+.ren-pi p { margin:.16rem 0; color:var(--ren-muted); font-size:.94rem; }
+.ren-people-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.85rem 1.15rem; }
+.ren-person { display:flex; align-items:center; gap:.95rem; border:1px solid var(--ren-border); padding:1rem; border-radius:8px; min-width:0; }
+.ren-portrait { display:block; flex:0 0 86px; width:86px; height:86px; border-radius:50%; background-image:url("../img/lab/roster-original.png"); background-repeat:no-repeat; background-size:511% auto; background-color:#fff; }
+.ren-portrait-liangchen {background-position:17.48% 14.86%;}
+.ren-portrait-wenjie {background-position:17.48% 31.96%;}
+.ren-portrait-ketang {background-position:17.48% 48.52%;}
+.ren-portrait-junxi {background-position:17.48% 64.99%;}
+.ren-portrait-binsheng {background-position:17.48% 81.83%;}
+.ren-person-text { flex:1; min-width:0; }
+.ren-role { font-size:.88rem; line-height:1.4; color:var(--ren-link); font-weight:500; margin:0 0 .38rem; }
+.ren-education { font-size:.82rem; line-height:1.48; margin:.18rem 0; color:var(--ren-muted); overflow-wrap:anywhere; }
+.ren-course-list { margin:1.35rem 0 2rem; display:grid; gap:0; border-top:1px solid var(--ren-border); }
+.ren-course { text-decoration:none !important; color:inherit; display:flex; align-items:center; gap:1rem; justify-content:space-between; padding:1.15rem .2rem; border-bottom:1px solid var(--ren-border); }
+.ren-course:hover h3 { color:var(--ren-link); }
+.ren-course-level { color:var(--ren-muted); font-size:.78rem; font-weight:650; }
+.ren-course p { margin:.25rem 0 0; font-size:.92rem; color:var(--ren-muted); }
+.ren-course-arrow { color:var(--ren-link); font-size:1.25rem; }
+@media(max-width:690px) {
+  .ren-people-grid { grid-template-columns:1fr; }
+  .ren-labheader { gap:.85rem; align-items:flex-start; }
+  .ren-labmark { flex-basis:56px; }
+  .ren-person { padding:.8rem; }
+  .ren-portrait { flex-basis:74px; width:74px; height:74px; }
+}
+@media(max-width:380px) {
+  .ren-pi { align-items:flex-start; gap:.7rem; }
+  .ren-pi img { width:84px; height:110px; }
+  .ren-person h3 { font-size:.98rem; }
+}
+
+/* Clear, quiet navigation and accessible page rhythm. */
+.ren-lab-link { display:inline-flex; align-items:center; gap:.45rem; font-weight:600; color:var(--ren-link); margin:.15rem 0 .2rem; }
+.ren-lab-link:hover { text-decoration:underline; }
+.ren-course:focus-visible, .ren-lab-link:focus-visible { outline:2px solid var(--ren-link); outline-offset:4px; }
+.ren-person h3 { overflow-wrap:anywhere; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior:auto !important; } }
+
+.ren-student-group { margin:1.3rem 0 .75rem; font-size:1.02rem; font-weight:650; color:var(--ren-muted); }
+
+
+/* The name is one typographic unit. Override upstream first/last-name weight splits. */
+html[data-ren-home="true"] h1,
+html[data-ren-home="true"] h1 span,
+html[data-ren-home="true"] h1 strong,
+html[data-ren-home="true"] h1 b {
+  font-weight: 500 !important;
+  letter-spacing: -.035em;
+}
+.navbar-brand,
+.navbar-brand span,
+.navbar-brand strong,
+.navbar-brand b {
+  font-weight: 600 !important;
+}
+/* Restrained school-inspired bright yellow: a rule or award accent, never yellow body text. */
+html[data-ren-palette="must"] .navbar-nav .active > a,
+html[data-ren-palette="must"] .navbar-nav .nav-link.active {
+  text-decoration: underline;
+  text-decoration-color: var(--ren-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .33em;
+}
