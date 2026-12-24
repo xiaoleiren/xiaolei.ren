@@ -8,12 +8,12 @@ root = Path("_site")
 required = [
     "index.html", "research/index.html", "publications/index.html",
     "people/index.html", "teaching/index.html", "service/index.html",
-    "join/index.html",
+    "join/index.html", "news/index.html",
     "teaching/embedded-systems-design/index.html",
     "teaching/computer-network-security/index.html",
     "teaching/software-project-management/index.html",
     "teaching/advanced-it/index.html", "teaching/cybersecurity/index.html",
-    "assets/img/xiaolei-ren.jpg", "assets/img/lab/roster-original.png", "assets/css/ren.css",
+    "assets/img/xiaolei-ren.jpg", "assets/img/lab/roster-original.png", "assets/css/ren.css", "apple-touch-icon.png",
 ]
 errors = []
 for path in required:
@@ -55,7 +55,7 @@ if not errors:
         parser.feed((root/path).read_text(encoding="utf-8"))
         for href in parser.paths:
             route=unquote(urlsplit(href).path).lstrip("/")
-            if route.startswith(("assets/img/lab/","assets/img/xiaolei-ren.jpg","assets/css/ren.css","teaching/")) or route.rstrip("/") in ("research","people","publications","service","join","teaching","cv"):
+            if route.startswith(("assets/img/lab/","assets/img/xiaolei-ren.jpg","assets/css/ren.css","teaching/")) or route.rstrip("/") in ("research","people","publications","service","join","teaching","news","cv"):
                 dest=root/route
                 if not (dest.is_file() or (dest/"index.html").is_file()):
                     errors.append(f"Broken site-owned link in {path}: {href}")
