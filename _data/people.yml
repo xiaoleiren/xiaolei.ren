@@ -35,3 +35,12 @@ groups:
     role: Undergraduate student
     prior: []
     photo: liangchen
+alumni:
+- title: Undergraduate thesis supervision · Graduated July 2026
+  members:
+  - name: Zimo Pi
+    destination: National University of Singapore (NUS)
+  - name: Jiahao Zhu
+    destination: Nanyang Technological University, Singapore (NTU)
+  - name: Zhenshi Zhou
+    destination: University of Southern California (USC)

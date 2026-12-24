@@ -44,6 +44,19 @@ nav_order: 3
 </div>
 {% endfor %}
 
+<h2 class="ren-section-head" id="alumni">Alumni</h2>
+{% for cohort in site.data.people.alumni %}
+<h3 class="ren-student-group">{{ cohort.title }}</h3>
+<ul class="ren-alumni-list">
+  {% for person in cohort.members %}
+  <li>
+    <strong class="ren-alumni-name">{{ person.name | escape }}</strong>
+    <span class="ren-alumni-destination">Master’s student, {{ person.destination | escape }}</span>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}
+
 <div class="ren-opportunity" markdown="1">
 **Join our laboratory.** We welcome motivated students interested in software security, program analysis and trustworthy AI. [Research opportunities](/join/).
 </div>

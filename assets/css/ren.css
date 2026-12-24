@@ -147,3 +147,17 @@ html[data-ren-research="true"] .post article h2 {
   font-size: clamp(1.35rem, 2.2vw, 1.6rem) !important;
   line-height: 1.35;
 }
+
+/* Alumni are displayed as an understated text roster, without portrait placeholders. */
+.ren-alumni-list { list-style:none; margin:0 0 1.6rem; padding:0; }
+.ren-alumni-list li {
+  display:grid; grid-template-columns:minmax(8rem,1fr) minmax(0,2.5fr);
+  gap:.35rem 1.1rem; align-items:baseline; padding:.65rem 0;
+  border-bottom:1px solid var(--ren-border);
+}
+.ren-alumni-list li:last-child { border-bottom:0; }
+.ren-alumni-name { color:var(--ren-heading); font-weight:620; overflow-wrap:anywhere; }
+.ren-alumni-destination { color:var(--ren-muted); font-size:.94rem; overflow-wrap:anywhere; }
+@media(max-width:575px) {
+  .ren-alumni-list li { grid-template-columns:1fr; gap:.15rem; }
+}

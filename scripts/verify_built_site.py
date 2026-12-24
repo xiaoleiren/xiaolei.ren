@@ -24,6 +24,18 @@ if not errors:
     for word in ["Ketang Chen", "Junxi Chen", "Binsheng Feng", "Wenjie Cao", "Liangchen Chen", "Program Analysis and Trustworthy Systems Laboratory", "Software Security and Reliability Research Center", "Current students", "PhD students", "Undergraduate students"]:
         if word not in people:
             errors.append("Missing team content: " + word)
+    # Verify the alumni cohort and each name/destination pair, not just isolated text.
+    if 'id="alumni"' not in people or "Graduated July 2026" not in people or "Undergraduate thesis supervision" not in people:
+        errors.append("Missing alumni cohort details")
+    import re
+    for name, destination in [
+        ("Zimo Pi", "National University of Singapore (NUS)"),
+        ("Jiahao Zhu", "Nanyang Technological University, Singapore (NTU)"),
+        ("Zhenshi Zhou", "University of Southern California (USC)"),
+    ]:
+        pattern = r'<li>\s*<strong class="ren-alumni-name">' + re.escape(name) + r'</strong>\s*<span class="ren-alumni-destination">Master’s student, ' + re.escape(destination) + r'</span>\s*</li>'
+        if not re.search(pattern, people):
+            errors.append("Missing or incorrect alumni entry: " + name)
     for path in required:
         if not path.endswith(".html"):
             continue
