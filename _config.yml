@@ -11,7 +11,7 @@ keywords: Xiaolei Ren, MUST, software security, compiler optimization, program a
   agent security, trustworthy systems
 lang: en
 icon: ren-icon.png
-apple_touch_icon: /apple-touch-icon.png
+apple_touch_icon: # Emitted by the site-owned post-render hook; avoids absolute filesystem paths.
 url: https://xiaolei.ren
 baseurl: ''
 # Final personal visual identity: MUST-inspired blue and bright yellow.
