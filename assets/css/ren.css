@@ -121,6 +121,6 @@ html[data-ren-palette="must"] .navbar-nav .nav-link.active {
 }
 
 /* Verified against the rendered al-folio theme, in both color modes. */
-h2.bibliography { color: var(--ren-muted); }
-ol.bibliography .title { font-weight: 600; color: var(--ren-heading); }
+.publications h2.bibliography { color: var(--ren-muted) !important; }
+ol.bibliography .title { font-weight: 600 !important; color: var(--ren-heading); }
 html[data-ren-home="true"] .more-info { font-family: inherit; font-size: .94rem; line-height: 1.6; color: var(--ren-muted); }
