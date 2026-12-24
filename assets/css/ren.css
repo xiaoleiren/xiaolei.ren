@@ -127,7 +127,7 @@ html[data-ren-home="true"] .more-info { font-family: inherit; font-size: .94rem;
 
 /* A more balanced portrait on the homepage only; preserve the original aspect ratio. */
 html[data-ren-home="true"] .profile {
-  width: clamp(180px, 24%, 235px) !important;
+  width: clamp(165px, 21%, 210px) !important;
   max-width: 100%;
 }
 html[data-ren-home="true"] .profile img {
@@ -137,7 +137,13 @@ html[data-ren-home="true"] .profile img {
 @media (max-width: 575px) {
   html[data-ren-home="true"] .profile {
     float: none !important;
-    width: min(70%, 200px) !important;
+    width: min(65%, 180px) !important;
     margin: 0 auto 1.25rem !important;
   }
+}
+
+/* Preserve the main Research title; make research categories and subsections quieter. */
+html[data-ren-research="true"] .post article h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.6rem) !important;
+  line-height: 1.35;
 }
