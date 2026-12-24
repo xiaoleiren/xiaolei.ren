@@ -15,17 +15,19 @@ description: Institutional, conference and research-community service.
 
 ## Conference organization
 
-- Local Chair, ISSRE 2027.
-- Associate Program Chair, Experience Reports and Tools Track, ACM SIGCSE TS 2027.
-- Session Chair and Co-Chair, IROS 2026.
-- Panel Chair, CCF International Conference on Service Science (ICSS 2026).
-- Local Co-Chair, Session Chair and Tutorial Author, IEEE APSEC 2025.
+- **Local Chair**, IEEE International Symposium on Software Reliability Engineering (ISSRE 2027).
+- **Associate Program Chair**, Experience Reports and Tools Track, ACM Technical Symposium on Computer Science Education (SIGCSE TS 2027).
+- IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026):
+  - **Session Chair**, Lightning Session: “Making Reinforcement Learning Practical for Manipulation.”
+  - **Session Co-Chair**: “Advancing Policy Learning for Robotic Manipulation.”
+- **Panel Chair**, 19th CCF International Conference on Service Science (ICSS 2026).
+- **Local Co-Chair, Session Chair and Tutorial Author**, 32nd IEEE Asia-Pacific Software Engineering Conference (APSEC 2025).
 
 ## Program committees and community service
 
-- Artifact Evaluation Committee, ACM CCS 2026.
-- International Conference on Advanced Security on Software and Systems (2025–2026).
-- QUATIC 2026.
+- Artifact Evaluation Committee, ACM Conference on Computer and Communications Security (CCS 2026).
+- International Conference on Advanced Security on Software and Systems (ASSS 2025–2026).
+- International Conference on the Quality of Information and Communications Technology (QUATIC 2026).
 - MLH AI Hackfest, Hackathon Judge (since April 2026).
 
 ## Journal reviewing
@@ -34,4 +36,10 @@ ACM Transactions on Software Engineering and Methodology; IEEE Transactions on S
 
 ## Conference reviewing
 
-ICRA 2027; ICME 2026; APSEC 2025; USENIX Security 2021–2022 and 2024; IEEE/ACM ASE 2020; ACM CCS 2019–2020; ICICS 2019–2021.
+- IEEE International Conference on Robotics and Automation (ICRA 2027).
+- IEEE International Conference on Multimedia and Expo (ICME 2026).
+- IEEE Asia-Pacific Software Engineering Conference (APSEC 2025).
+- USENIX Security Symposium (2021–2022, 2024).
+- IEEE/ACM International Conference on Automated Software Engineering (ASE 2020).
+- ACM Conference on Computer and Communications Security (CCS 2019–2020).
+- International Conference on Information and Communications Security (ICICS 2019–2021).

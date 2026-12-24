@@ -27,14 +27,18 @@ Security and assurance of foundation models and AI agents, robustness evaluation
 
 ## Research funding
 
-- **FDCT**, 2025–2027 (PI; projects 0011/2025/ITP1 and 0134/2024/RIB2):
-  - Compiler Optimization and Binary Code Security: Impact Analysis and Intelligent Platform Development.
-  - Runtime Efficiency and Code Security: Quality Evaluation and Optimization Strategies for AI-Generated Code.
-- **MUST**, Faculty Research Grant (PI, 2025–2026).
-- **FDCT**, Systematic Concurrency Verification and Repair for Rust-Based Critical Software (2026–2029).
+**Science and Technology Development Fund (FDCT), Macao**
+
+- Compiler Optimization and Binary Code Security: Impact Analysis and Intelligent Platform Development (PI, 2025–2027).
+- Runtime Efficiency and Code Security: Quality Evaluation and Optimization Strategies for AI-Generated Code (PI, 2025–2027).
+- Systematic Concurrency Verification and Repair for Rust-Based Critical Software (2026–2029).
+
+**Macau University of Science and Technology (MUST)**
+
+- Faculty Research Grant (PI, 2025–2026).
 
 ## Honors
 
-- **ACM SIGPLAN Distinguished Paper Award**, PLDI 2021.
+- **ACM SIGPLAN Distinguished Paper Award**, ACM SIGPLAN International Conference on Programming Language Design and Implementation (PLDI 2021).
 
 Explore the [publication list](/publications/) or [team](/people/).

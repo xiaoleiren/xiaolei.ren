@@ -124,3 +124,20 @@ html[data-ren-palette="must"] .navbar-nav .nav-link.active {
 .publications h2.bibliography { color: var(--ren-muted) !important; }
 ol.bibliography .title { font-weight: 600 !important; color: var(--ren-heading); }
 html[data-ren-home="true"] .more-info { font-family: inherit; font-size: .94rem; line-height: 1.6; color: var(--ren-muted); }
+
+/* A more balanced portrait on the homepage only; preserve the original aspect ratio. */
+html[data-ren-home="true"] .profile {
+  width: clamp(180px, 24%, 235px) !important;
+  max-width: 100%;
+}
+html[data-ren-home="true"] .profile img {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 575px) {
+  html[data-ren-home="true"] .profile {
+    float: none !important;
+    width: min(70%, 200px) !important;
+    margin: 0 auto 1.25rem !important;
+  }
+}

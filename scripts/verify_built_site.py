@@ -59,6 +59,17 @@ if not errors:
                 dest=root/route
                 if not (dest.is_file() or (dest/"index.html").is_file()):
                     errors.append(f"Broken site-owned link in {path}: {href}")
+    service = (root / "service/index.html").read_text(encoding="utf-8")
+    for word in ["Making Reinforcement Learning Practical for Manipulation", "Advancing Policy Learning for Robotic Manipulation", "International Symposium on Software Reliability Engineering", "International Conference on Intelligent Robots and Systems", "Conference on Computer and Communications Security"]:
+        if word not in service:
+            errors.append("Missing conference details: " + word)
+    research = (root / "research/index.html").read_text(encoding="utf-8")
+    for word in ["Compiler Optimization and Binary Code Security", "Runtime Efficiency and Code Security", "Systematic Concurrency Verification and Repair for Rust-Based Critical Software", "Science and Technology Development Fund"]:
+        if word not in research:
+            errors.append("Missing research funding detail: " + word)
+    for word in ["0011/2025/ITP1", "0134/2024/RIB2"]:
+        if word in research:
+            errors.append("Unwanted funding reference: " + word)
     if "Einstein" in (root/"publications/index.html").read_text(encoding="utf-8"):
         errors.append("Demo bibliography was not removed")
     if (root / "cv/index.html").is_file():
