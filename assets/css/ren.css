@@ -143,7 +143,7 @@ html[data-ren-home="true"] .profile img {
 }
 
 /* Preserve the main Research title; make research categories and subsections quieter. */
-html[data-ren-research="true"] main h2 {
+html[data-ren-research="true"] .post article h2 {
   font-size: clamp(1.35rem, 2.2vw, 1.6rem) !important;
   line-height: 1.35;
 }
