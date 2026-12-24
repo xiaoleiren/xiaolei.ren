@@ -29,6 +29,7 @@ description: Institutional, conference and research-community service.
 - International Conference on Advanced Security on Software and Systems (ASSS 2025–2026).
 - International Conference on the Quality of Information and Communications Technology (QUATIC 2026).
 - MLH AI Hackfest, Hackathon Judge (since April 2026).
+- Macao community volunteer (September 2024–present), including the 15th National Games and the 12th National Games for Persons with Disabilities (Guangdong–Hong Kong–Macao Greater Bay Area); recipient of the Silver Award under the Star Volunteer Commendation Scheme from Macao’s Education and Youth Development Bureau (DSEDJ).
 
 ## Journal reviewing
 

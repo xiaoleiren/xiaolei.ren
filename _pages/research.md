@@ -31,7 +31,7 @@ Security and assurance of foundation models and AI agents, robustness evaluation
 
 - Compiler Optimization and Binary Code Security: Impact Analysis and Intelligent Platform Development (PI, 2025–2027).
 - Runtime Efficiency and Code Security: Quality Evaluation and Optimization Strategies for AI-Generated Code (PI, 2025–2027).
-- Systematic Concurrency Verification and Repair for Rust-Based Critical Software (2026–2029).
+- Systematic Concurrency Verification and Repair for Rust-Based Critical Software (PI, 2026–2029).
 
 **Macau University of Science and Technology (MUST)**
 
