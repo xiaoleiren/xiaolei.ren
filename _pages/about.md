@@ -8,7 +8,6 @@ profile:
   align: right
   image: xiaolei-ren.jpg
   image_circular: false
-  more_info: <p>Faculty of Computer and Data Science</p><p>MUST · Macau SAR</p>
 selected_papers: true
 social: true
 announcements:
