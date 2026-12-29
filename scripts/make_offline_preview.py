@@ -70,7 +70,7 @@ def header(title,subtitle=''):
 meta,body=read(root/'_pages/about.md')
 home=f'''<div class="home-hero"><div class="home-title"><h1>Xiaolei Ren</h1><p class="home-subtitle">{meta['subtitle']}</p>
 <div class="home-contact"><a href="mailto:xlren@must.edu.mo">Email</a><a href="https://scholar.google.com/citations?user=E4KRUtoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://github.com/xiaoleiren" target="_blank" rel="noopener">GitHub</a></div>
-</div><figure class="home-photo"><img src="{photo}" alt="Xiaolei Ren"><figcaption>School of Computer Science<br>and Engineering, MUST</figcaption></figure></div>'''
+</div><figure class="home-photo"><img src="{photo}" alt="Xiaolei Ren"><figcaption>Faculty of Computer and Data Science, MUST</figcaption></figure></div>'''
 home+=md(body)
 home+='''<section class="home-section"><h2>News</h2>'''
 for n in sorted((root/'_news').glob('*.md'),reverse=True):
@@ -89,7 +89,7 @@ add('/publications/',header('Publications',meta['description'])+md(intro)+'<div 
 # People: the production page and offline preview use the same data and CSS.
 team=data('people.yml')
 people=header('People')+f'''<div class="ren-labheader"><div class="ren-labmark" role="img" aria-label="Laboratory logo"></div><div><h2>{E(team['lab_name'])}</h2><p class="ren-chinese" lang="zh">{E(team['lab_name_zh'])}</p><p>{E(team['center'])}<br><span class="ren-chinese" lang="zh">{E(team['center_zh'])}</span><br>{E(team['institution'])}</p></div></div>
-<h2 class="ren-section-head">Principal investigator</h2><section class="ren-pi"><img src="{photo}" alt="Xiaolei Ren" width="110" height="145"><div><h3><a href="/">Xiaolei Ren</a></h3><p>Assistant Professor · School of Computer Science and Engineering, MUST</p><p><a href="/research/">Research</a> · <a href="mailto:xlren@must.edu.mo">Email</a></p></div></section>'''
+<h2 class="ren-section-head">Principal investigator</h2><section class="ren-pi"><img src="{photo}" alt="Xiaolei Ren" width="110" height="145"><div><h3><a href="/">Xiaolei Ren</a></h3><p>Assistant Professor · Faculty of Computer and Data Science, MUST</p><p><a href="/research/">Research</a> · <a href="mailto:xlren@must.edu.mo">Email</a></p></div></section>'''
 people+='<h2 class="ren-section-head">Current students</h2>'
 for group in team['groups']:
     people+=f'<h3 class="ren-student-group">{E(group["title"])}</h3><div class="ren-people-grid">'
