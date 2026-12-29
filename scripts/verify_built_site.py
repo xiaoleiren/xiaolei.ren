@@ -72,7 +72,7 @@ if not errors:
                 if not (dest.is_file() or (dest/"index.html").is_file()):
                     errors.append(f"Broken site-owned link in {path}: {href}")
     service = (root / "service/index.html").read_text(encoding="utf-8")
-    for word in ["Making Reinforcement Learning Practical for Manipulation", "Advancing Policy Learning for Robotic Manipulation", "International Symposium on Software Reliability Engineering", "International Conference on Intelligent Robots and Systems", "Conference on Computer and Communications Security", "Macao community volunteer", "15th National Games", "12th National Games for Persons with Disabilities", "Star Volunteer Commendation Scheme", "Silver Award"]:
+    for word in ["Making Reinforcement Learning Practical for Manipulation", "Advancing Policy Learning for Robotic Manipulation", "International Symposium on Software Reliability Engineering", "International Conference on Intelligent Robots and Systems", "Conference on Computer and Communications Security", "Macao Volunteer", "15th National Games", "12th National Games for Persons with Disabilities", "Star Volunteer Commendation Scheme", "Silver Award"]:
         if word not in service:
             errors.append("Missing conference details: " + word)
     research = (root / "research/index.html").read_text(encoding="utf-8")
