@@ -8,7 +8,7 @@ profile:
   align: right
   image: xiaolei-ren.jpg
   image_circular: false
-  more_info: <p>School of Computer Science<br>and Engineering</p><p>MUST · Macau SAR</p>
+  more_info: <p>Faculty of Computer and Data Science</p><p>MUST · Macau SAR</p>
 selected_papers: true
 social: true
 announcements:
@@ -21,7 +21,7 @@ latest_posts:
 
 <div id="about"></div>
 
-I am an Assistant Professor in the School of Computer Science and Engineering at [Macau University of Science and Technology (MUST)](https://fie.must.edu.mo/id-1444/person/view/id-12435.html). My research brings together program analysis, software security and trustworthy AI to develop reliable systems — from compiled programs to autonomous agents.
+I am an Assistant Professor in the Faculty of Computer and Data Science at [Macau University of Science and Technology (MUST)](https://fie.must.edu.mo/id-1444/person/view/id-12435.html). My research brings together program analysis, software security and trustworthy AI to develop reliable systems — from compiled programs to autonomous agents.
 
 I lead the [Program Analysis and Trustworthy Systems Laboratory](/people/) within the Software Security and Reliability Research Center.
 
