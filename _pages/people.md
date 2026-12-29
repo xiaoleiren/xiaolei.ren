@@ -20,7 +20,7 @@ nav_order: 3
   <img src="{{ '/assets/img/xiaolei-ren.jpg' | relative_url }}" alt="Xiaolei Ren" width="110" height="145" loading="lazy">
   <div>
     <h3><a href="{{ '/' | relative_url }}">Xiaolei Ren</a></h3>
-    <p>Assistant Professor · School of Computer Science and Engineering, MUST</p>
+    <p>Assistant Professor · Faculty of Computer and Data Science, MUST</p>
     <p><a href="{{ '/research/' | relative_url }}">Research</a> · <a href="mailto:xlren@must.edu.mo">Email</a></p>
   </div>
 </section>
