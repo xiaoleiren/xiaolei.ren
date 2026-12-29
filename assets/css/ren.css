@@ -161,3 +161,9 @@ html[data-ren-research="true"] .post article h2 {
 @media(max-width:575px) {
   .ren-alumni-list li { grid-template-columns:1fr; gap:.15rem; }
 }
+
+
+/* Social icons beneath the homepage profile: slightly quieter visual weight. */
+html[data-ren-home="true"] .social .contact-icons a {
+  font-size: 1.65rem !important;
+}
