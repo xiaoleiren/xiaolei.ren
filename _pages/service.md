@@ -18,17 +18,20 @@ description: Institutional, conference and research-community service.
 - **Local Chair**, IEEE International Symposium on Software Reliability Engineering (ISSRE 2027).
 - **Associate Program Chair**, Experience Reports and Tools Track, ACM Technical Symposium on Computer Science Education (SIGCSE TS 2027).
 - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026):
-  - **Session Chair**, Lightning Session: “Making Reinforcement Learning Practical for Manipulation.”
-  - **Session Co-Chair**: “Advancing Policy Learning for Robotic Manipulation.”
+  - **Session Chair**, “Making Reinforcement Learning Practical for Manipulation.”
+  - **Session Co-Chair**, “Advancing Policy Learning for Robotic Manipulation.”
 - **Panel Chair**, 19th CCF International Conference on Service Science (ICSS 2026).
-- **Local Co-Chair, Session Chair and Tutorial Author**, 32nd IEEE Asia-Pacific Software Engineering Conference (APSEC 2025).
+- 32nd IEEE Asia-Pacific Software Engineering Conference (APSEC 2025):
+  - **Local Co-Chair**, Organizing Committee.
+  - **Speaker**, New Faculty Forum, “Navigating the Early Years: From PhD Candidate to Assistant Professor in Software Engineering.”
+  - **Session Chair**, Session 2A: Program Analysis (Technical Track).
 
 ## Program committees and community service
 
-- Artifact Evaluation Committee, ACM Conference on Computer and Communications Security (CCS 2026).
-- International Conference on Advanced Security on Software and Systems (ASSS 2025–2026).
-- International Conference on the Quality of Information and Communications Technology (QUATIC 2026).
-- MLH AI Hackfest, Hackathon Judge (since April 2026).
+- **Artifact Evaluation Committee Member**, ACM Conference on Computer and Communications Security (CCS 2026).
+- **Program Committee Member**, International Conference on Advanced Security on Software and Systems (ASSS 2025–2026).
+- **Program Committee Member**, International Conference on the Quality of Information and Communications Technology (QUATIC 2026).
+- **Hackathon Judge**, Major League Hacking (MLH) AI Hackfest (2026).
 - Macao community volunteer (September 2024–present), including the 15th National Games and the 12th National Games for Persons with Disabilities (Guangdong–Hong Kong–Macao Greater Bay Area); recipient of the Silver Award under the Star Volunteer Commendation Scheme from Macao’s Education and Youth Development Bureau (DSEDJ).
 
 ## Journal reviewing
