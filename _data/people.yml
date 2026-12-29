@@ -9,19 +9,19 @@ groups:
   - name: Ketang Chen
     role: PhD student
     prior:
-    - Master’s degree — Guangdong University of Technology
+    - Master’s degree from Guangdong University of Technology
     photo: ketang
   - name: Junxi Chen
     role: PhD student
     prior:
-    - Bachelor’s degree — Sun Yat-sen University
-    - Master’s degree — Macau University of Science and Technology
+    - Bachelor’s degree from Sun Yat-sen University
+    - Master’s degree from Macau University of Science and Technology
     photo: junxi
   - name: Binsheng Feng
     role: PhD student
     prior:
-    - Bachelor’s degree — Northeastern University
-    - Master’s degree — Southeast University
+    - Bachelor’s degree from Northeastern University
+    - Master’s degree from Southeast University
     photo: binsheng
 - title: Master’s students
   members:
