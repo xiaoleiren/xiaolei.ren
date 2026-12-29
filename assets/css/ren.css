@@ -127,7 +127,7 @@ html[data-ren-home="true"] .more-info { font-family: inherit; font-size: .94rem;
 
 /* A more balanced portrait on the homepage only; preserve the original aspect ratio. */
 html[data-ren-home="true"] .profile {
-  width: clamp(165px, 21%, 210px) !important;
+  width: clamp(140px, 17.5%, 175px) !important;
   max-width: 100%;
 }
 html[data-ren-home="true"] .profile img {
@@ -137,7 +137,7 @@ html[data-ren-home="true"] .profile img {
 @media (max-width: 575px) {
   html[data-ren-home="true"] .profile {
     float: none !important;
-    width: min(65%, 180px) !important;
+    width: min(55%, 150px) !important;
     margin: 0 auto 1.25rem !important;
   }
 }
