@@ -40,7 +40,7 @@ Security and assurance of foundation models and AI agents, robustness evaluation
 ## Honors
 
 - **ACM SIGPLAN Distinguished Paper Award**, ACM SIGPLAN International Conference on Programming Language Design and Implementation (PLDI 2021).
-- **Faculty Advisor**, Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling (MCM/ICM 2026): Honorable Mention (H Award), awarded to student team members Yanqing Zhao and Jiehao Li.
+- **Faculty Advisor**, Mathematical Contest in Modeling/Interdisciplinary Contest in Modeling (MCM/ICM 2026): Honorable Mention (H Award), awarded to student team members Yanqing Zhao and Jiehao Li.
 - **Faculty Advisor**, **Gold Award**, 2026 Guangdong-Hong Kong-Macao Greater Bay Area Embodied Intelligence Robotics Competition, “UAV Red-Blue Showdown” (October 2026), awarded to student team members Ziyan Sang and Zhenbin Peng.
 
 Explore the [publication list](/publications/) or [team](/people/).
