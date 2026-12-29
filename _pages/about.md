@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Assistant Professor · <a href="https://fie.must.edu.mo/id-1444/person/view/id-12435.html">Macau University
+subtitle: Assistant Professor · <a href="https://fie.must.edu.mo/id-1444/person/view/id-12435.html?locale=en_US">Macau University
   of Science and Technology</a>
 profile:
   align: right
@@ -21,7 +21,7 @@ latest_posts:
 
 <div id="about"></div>
 
-I am an Assistant Professor in the Faculty of Computer and Data Science at [Macau University of Science and Technology (MUST)](https://fie.must.edu.mo/id-1444/person/view/id-12435.html). My research brings together program analysis, software security and trustworthy AI to develop reliable systems — from compiled programs to autonomous agents.
+I am an Assistant Professor in the Faculty of Computer and Data Science at [Macau University of Science and Technology (MUST)](https://fie.must.edu.mo/id-1444/person/view/id-12435.html?locale=en_US). My research brings together program analysis, software security and trustworthy AI to develop reliable systems — from compiled programs to autonomous agents.
 
 I lead the [Program Analysis and Trustworthy Systems Laboratory](/people/) within the Software Security and Reliability Research Center.
 
