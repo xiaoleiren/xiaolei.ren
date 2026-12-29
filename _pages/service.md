@@ -10,7 +10,7 @@ description: Institutional, conference and research-community service.
 ## Institutional and professional service
 
 - Vice Chair, IEEE Computer Society Macau Chapter (2025–present).
-- Secretary, Research Committee, School of Computer Science and Engineering, MUST (2024–present).
+- Secretary, Research Committee, Faculty of Computer and Data Science, MUST (2024–present).
 - Member, ACM, IEEE and CCF.
 
 ## Conference organization
@@ -32,7 +32,7 @@ description: Institutional, conference and research-community service.
 - **Program Committee Member**, International Conference on Advanced Security on Software and Systems (ASSS 2025–2026).
 - **Program Committee Member**, International Conference on the Quality of Information and Communications Technology (QUATIC 2026).
 - **Hackathon Judge**, Major League Hacking (MLH) AI Hackfest (2026).
-- Macao community volunteer (September 2024–present), including the 15th National Games and the 12th National Games for Persons with Disabilities (Guangdong–Hong Kong–Macao Greater Bay Area); recipient of the Silver Award under the Star Volunteer Commendation Scheme from Macao’s Education and Youth Development Bureau (DSEDJ).
+- Macao Volunteer (September 2024–present), including the 15th National Games and the 12th National Games for Persons with Disabilities (Guangdong–Hong Kong–Macao Greater Bay Area); recipient of the Silver Award under the Star Volunteer Commendation Scheme from Macao’s Education and Youth Development Bureau (DSEDJ).
 
 ## Journal reviewing
 
